@@ -1,4 +1,4 @@
-cardLoc="$HOME/Desktop/notes/Flashcards"
+cardLoc=~/Desktop/notes/Flashcards
 
 addCard() {
 	[[ -z $1 ]] && {
